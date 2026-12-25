@@ -13,6 +13,8 @@ RFM (Recency, Frequency, Monetary) for 800 customers, then K-Means with 3 groups
 
 The sample data was generated with three customer types, so clear groups are expected. The actions are untested suggestions.
 
+![Dashboard](dashboard.png)
+
 ## Files
 `segment.py`, `transactions.csv`, `customer_segments.csv`, `POWERBI_GUIDE.md`
 
